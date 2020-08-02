@@ -1,0 +1,43 @@
+Documentation for the version of `OSCAR` modified for ENV376 at Princeton University.
+
+This repository is a fork of [https://github.com/tgasser/OSCAR](https://github.com/tgasser/OSCAR), with modifications made to facilitate the ENV367 course. The contents of this Wiki are largely copied from the supporting documentation and examples in the original repository, as well as documentation of the ENV367 adaptation of a previous version of the course.
+
+# Core structure
+
+Here is a quick overview of the files contained in the `core_fct` folder and their content.
+
+| File | Content |
+| --- | --- |
+| `cls_main` | definition of the `Model` and `Process` classes upon which OSCAR v3 is based |
+| `fct_calib` | functions to calibrate some of the model's parameters |
+| `fct_genD` | functions to generate consistent timeseries of drivers |
+| `fct_genMC` | functions to generate the Monte Carlo setup |
+| `fct_loadD` | functions to load the primary drivers |
+| `fct_loadP` | functions to load the primary parameters, some of them being loaded from files and others manually written there |
+| `fct_misc` | a bunch of useful functions, notably including the solving schemes, a generic loading function called `load_data`, and a function to regionally aggregate datasets called `aggreg_region` |
+| `fct_process` | equations for the physical processes constituting OSCAR; also contains `OSCAR` and submodels |
+| `fct_wrap` | wrapper function to run the model in a not-so-flexible standard mode |
+
+
+# Quickstart
+
+A historical and `OSCAR` is most easily run by using the `run_model` wrapper function in `oscar.fct_wrap`. This will run two sets of simulations: first, a *historical* simulation using historical observations of emissions, radiative forcing, and land use and land coverage changes. Then, it will run *scenario* simulations of possible future paths, according to the forcing data supplied in the `For1` argument. The forcing data describing the Representative Concentration Pathway (RCP) and Shared Socioeconomic Pathway (SSP) simulations can be created using the `load_all_scen` function in `oscar.fct_loadD`.
+
+A basic example of such usage, taken from Example 1, is given below. It first performs a historical simulation from 1750 to 2014, with the industrial era starting in 1750. Then, it performs a "future scenario" simulation, with emissions prescribed by the four RCP scenarios, between 2014 and 2100.
+
+```python
+from core_fct.fct_wrap import run_model
+from core_fct.fct_process import OSCAR
+from core_fct.fct_loadD import load_all_scen
+
+## load RCP-specific drivers
+For_rcp = load_all_scen(mod_region='RCP_5reg', group_scen=['RCP2.6', 'RCP4.5', 'RCP6.0', 'RCP8.5'], LCC='gross')
+
+## we want to output all the variables that are solved for in the simulation
+var_keep = list(OSCAR._processes.keys())
+
+## run the model and save output
+model_output = run_model(OSCAR, (1750, 1750, 2014, 2100), For1=For_rcp, mod_region='RCP_5reg', output=True, var_keep=var_keep,)
+```
+
+The `mod_region` parameter specifies the regions into which parts of the globe are partitioned in defining emissions and regional properties. An explanation of the regions is given on the Regions page.
