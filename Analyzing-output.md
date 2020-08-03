@@ -1,0 +1,1 @@
+The wrapper function `run_model` returns a dictionary of `DataSets` containing the parameters specified for the model run, the initial conditions taken for the historical and scenario simulations, the forcing data for each, and the model output (simulated quantities) for each. 
