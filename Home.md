@@ -26,9 +26,9 @@ Here is a quick overview of the files contained in the `oscar` folder and their 
 A basic example of such usage, taken from Example 1, is given below. It first performs a historical simulation from 1750 to 2014, with the industrial era starting in 1750. Then, it performs a "future scenario" simulation, with emissions prescribed by the four RCP scenarios, between 2014 and 2100.
 
 ```python
-from core_fct.fct_wrap import run_model
-from core_fct.fct_process import OSCAR
-from core_fct.fct_loadD import load_all_scen
+from oscar.fct_wrap import run_model
+from oscar.fct_process import OSCAR
+from oscar.fct_loadD import load_all_scen
 
 ## load RCP-specific drivers
 For_rcp = load_all_scen(mod_region='RCP_5reg', group_scen=['RCP2.6', 'RCP4.5', 'RCP6.0', 'RCP8.5'], LCC='gross')
