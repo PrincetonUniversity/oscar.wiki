@@ -2,7 +2,7 @@ Documentation for the version of `OSCAR` modified for ENV376 at Princeton Univer
 
 This repository is a fork of [https://github.com/tgasser/OSCAR](https://github.com/tgasser/OSCAR), with modifications made to facilitate the ENV367 course. The contents of this Wiki are largely copied from the supporting documentation and examples in the original repository, as well as documentation of the ENV367 adaptation of a previous version of the course.
 
-# Core structure
+## Core structure of the code
 
 Here is a quick overview of the files contained in the `core_fct` folder and their content.
 
@@ -19,7 +19,7 @@ Here is a quick overview of the files contained in the `core_fct` folder and the
 | `fct_wrap` | wrapper function to run the model in a not-so-flexible standard mode |
 
 
-# Quickstart
+## Quickstart
 
 `OSCAR` is most easily run by using the `run_model` wrapper function in `oscar.fct_wrap`. This will run two sets of simulations: first, a *historical* simulation using historical observations of emissions, radiative forcing, and land use and land coverage changes. Then, it will run *scenario* simulations of possible future paths, according to the forcing data supplied in the `For1` argument. The forcing data describing the Representative Concentration Pathway (RCP) and Shared Socioeconomic Pathway (SSP) simulations can be created using the `load_all_scen` function in `oscar.fct_loadD`.
 
