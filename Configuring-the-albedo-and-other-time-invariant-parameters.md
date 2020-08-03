@@ -1,4 +1,4 @@
-Time-invariant parameters, such as the surface albedo, are specified in the `Par` parameter `DataSet` supplied to `run_model`.
+Time-invariant parameters, such as the surface albedo, are specified in the `Par0` `DataSet` supplied to `run_model`. If `Par0` is not defined; default values are used. To modify the parameters, load the default parameters with the `load_all_param` function defined in `core_fct.fct_loadP`, update the desired values of the `DataSet`, and pass the updated `DataSet` as the `Par0` option in `run_model`.
 
 ### Parameters
 
