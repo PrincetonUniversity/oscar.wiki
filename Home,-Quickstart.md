@@ -21,7 +21,7 @@ Here is a quick overview of the files contained in the `core_fct` folder and the
 
 # Quickstart
 
-A historical and `OSCAR` is most easily run by using the `run_model` wrapper function in `oscar.fct_wrap`. This will run two sets of simulations: first, a *historical* simulation using historical observations of emissions, radiative forcing, and land use and land coverage changes. Then, it will run *scenario* simulations of possible future paths, according to the forcing data supplied in the `For1` argument. The forcing data describing the Representative Concentration Pathway (RCP) and Shared Socioeconomic Pathway (SSP) simulations can be created using the `load_all_scen` function in `oscar.fct_loadD`.
+`OSCAR` is most easily run by using the `run_model` wrapper function in `oscar.fct_wrap`. This will run two sets of simulations: first, a *historical* simulation using historical observations of emissions, radiative forcing, and land use and land coverage changes. Then, it will run *scenario* simulations of possible future paths, according to the forcing data supplied in the `For1` argument. The forcing data describing the Representative Concentration Pathway (RCP) and Shared Socioeconomic Pathway (SSP) simulations can be created using the `load_all_scen` function in `oscar.fct_loadD`.
 
 A basic example of such usage, taken from Example 1, is given below. It first performs a historical simulation from 1750 to 2014, with the industrial era starting in 1750. Then, it performs a "future scenario" simulation, with emissions prescribed by the four RCP scenarios, between 2014 and 2100.
 
