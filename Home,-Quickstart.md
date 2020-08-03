@@ -40,4 +40,4 @@ var_keep = list(OSCAR._processes.keys())
 model_output = run_model(OSCAR, (1750, 1750, 2014, 2100), For1=For_rcp, mod_region='RCP_5reg', output=True, var_keep=var_keep,)
 ```
 
-The `mod_region` parameter specifies the regions into which parts of the globe are partitioned in defining emissions and regional properties. An explanation of the regions is given on the Regions page.
+The `mod_region` parameter specifies the method by which parts of the globe are partitioned into regions when defining emissions and regional properties. An explanation of the regions is given on the [Regions](Description of regions) page.
