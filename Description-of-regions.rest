@@ -1,3 +1,5 @@
+The mapping between countries and regions of the globe in each partitioning method (set by `mod_region`) is given in the [input data directory](https://github.com/danjruth/OSCAR/tree/master/oscar/input_data/regions). The table below gives the partitioning for each method.
+
 +-----+-----------+-----+---------+-----------+---------+--------+----------+-------+---------+---------+---------+
 |Code |Country    |GTAP |SRES4    |SRES11     |RECCAP*  |Raupach*|Houghton  |IMACLIM|Kyoto    |RCP5     |RCP10*   |
 +-----+-----------+-----+---------+-----------+---------+--------+----------+-------+---------+---------+---------+
