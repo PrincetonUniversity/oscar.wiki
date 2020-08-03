@@ -1,5 +1,5 @@
   * [Home](Home)
-    * Core structure of the code(Home)
+    * [Core structure of the code](Home#core-structure-of-the-code)
     * [Quickstart](Home#quickstart)
   * [Description of regions](Description-of-regions)
   * Usage
