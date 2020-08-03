@@ -1,5 +1,6 @@
-  * [Home](Home,-Quickstart)
-  * [Quickstart](Home,-Quickstart#quickstart)
+  * [Home](Home)
+    * Core structure of the code(Home)
+    * [Quickstart](Home#quickstart)
   * [Description of regions](Description-of-regions)
   * Usage
     * [Running with default (RCP, SSP) scenarios](Running-with-default-scenarios)
