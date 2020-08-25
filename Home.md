@@ -18,7 +18,7 @@ Here is a quick overview of the files contained in the `oscar` folder and their 
 | `fct_loadP` | functions to load the primary parameters, some of them being loaded from files and others manually written there |
 | `fct_misc` | a bunch of useful functions, notably including the solving schemes, a generic loading function called `load_data`, and a function to regionally aggregate datasets called `aggreg_region` |
 | `fct_process` | equations for the physical processes constituting OSCAR; also contains `OSCAR` and submodels |
-| `fct_wrap` | wrapper function to run the model in standard mode (not-so-flexible) |
+| `fct_wrap` | wrapper function to easily run the model in standard mode |
 
 
 ## Quickstart
