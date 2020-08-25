@@ -6,7 +6,7 @@ We have created an `env-geo-367` conda environment and an `oscar` package dedica
 
 ## Core structure of the code
 
-Here is a quick overview of the files contained in the `oscar` folder and their content.
+Here is a quick overview of the files contained in the `oscar` package and their content.
 
 | File | Content |
 | --- | --- |
