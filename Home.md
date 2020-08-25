@@ -10,7 +10,7 @@ Here is a quick overview of the files contained in the `oscar` folder and their 
 
 | File | Content |
 | --- | --- |
-| `cls_main` | definition of the `Model` and `Process` classes upon which OSCAR v3 is based |
+| `cls_main` | definition of the `Model` and `Process` classes upon which the model OSCAR v3 is based |
 | `fct_calib` | functions to calibrate some of the model's parameters |
 | `fct_genD` | functions to generate consistent timeseries of drivers |
 | `fct_genMC` | functions to generate the Monte Carlo setup |
