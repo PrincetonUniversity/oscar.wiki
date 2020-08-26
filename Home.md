@@ -1,5 +1,7 @@
 Documentation for the version of the compact Earth system model `OSCAR` modified for the Princeton University course ENV367 "Earth System Modelling, assessing mitigation strategies" taught by Laure Resplandy. 
 
+NOTE: this material is in a perpetual work in progress. If you find some mistakes or have suggestions, please let us know.
+
 This repository is a fork of [https://github.com/tgasser/OSCAR](https://github.com/tgasser/OSCAR), with modifications made to facilitate the ENV367 course. The contents of this Wiki are largely copied from the supporting documentation and examples in the original repository, as well as documentation specific to the ENV367 course.
 
 We have created an `env-geo-367` conda environment and an `oscar` package dedicated to the course which are installed on the Princeton University server Adroit. This environment and package are designed to facilitate the use of the model. For instance, you should be able to easily load the model by running `import oscar` from a Jupyter notebook you are running on Adroit using this `env-geo-367` environment.
