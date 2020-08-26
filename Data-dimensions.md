@@ -4,15 +4,15 @@ Here is a table summerizing the various dimensions over which OSCAR's input, int
 | --- | --- |
 | `year` | time axis |
 | `config` | Monte Carlo elements |
-| `spc_halo` | species of halogenated compounds |
 | `box_osurf` | pools for the surface ocean carbon cycling |
 | `reg_land` | land carbon-cycle regions |
+| `reg_pf` | regions specific to the permafrost module |
 | `bio_land` | land carbon-cycle biomes |
 | `bio_from` | origine biomes of the land-use perturbations |
 | `bio_to` | destination biomes of the land-use perturbations |
 | `box_hwp` | pools of harvested wood products  |
-| `reg_pf` | regions specific to the permafrost module |
 | `box_thaw` | pools of thawed permafrost |
 | `spc_bb` | species from biomass burning |
+| `spc_halo` | species of halogenated compounds |
 | `reg_slcf` | regions specific to SLCF regional saturation effects |
-| `reg_bcsnow` | regions specific to BC deposition on snow |
+| `reg_bcsnow` | regions specific to Black Carbon deposition on snow |
