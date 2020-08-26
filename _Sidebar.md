@@ -3,11 +3,11 @@
     * [Quickstart](Home#quickstart)
   * Model
     * [Modelling physical processes](Modelling-physical-processes)
-    * [Modeled variables](Modeled-variables)
     * [Data dimensions](Data-dimensions)
-    * [Description of regions](Description-of-regions)    
+    * [Modeled variables](Modeled-variables)    
+    * [Time invariant parameters such as albedo](Configuring-time-invariant-parameters-such-as-albedo) 
+    * [Description of regions](Description-of-regions)         
   * Usage
-    * [Forcing data and running with custom emissions or land use scenarios](Running-with-custom-emissions-or-land-use-scenarios)
-    * [Configuring time invariant parameters such as albedo](Configuring-time-invariant-parameters-such-as-albedo)  
+    * [Forcing data and running with custom emissions or land use scenarios](Running-with-custom-emissions-or-land-use-scenarios)   
   * [Analyzing output](Analyzing-output)
   * [Tools for ENV367](Tools-for-ENV367)
