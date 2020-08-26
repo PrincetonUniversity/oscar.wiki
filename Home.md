@@ -27,7 +27,7 @@ Here is a quick overview of the files contained in the `oscar` package and their
 
 `OSCAR` is most easily run by using the `run_model` wrapper function in `oscar.fct_wrap`. This will run two sets of simulations: first, a *historical* simulation using historical observation-based emissions, radiative forcing, and land use and land coverage changes between 1750 and 2014. Then, it will run *scenario* simulations of possible future paths after 2014. The properties of the future scenario are supplied by the user as a forcing data in the `For1` argument and should include future emissions, radiative forcing, land use and land coverage changes. Examples of future forcing data are the Representative Concentration Pathways (RCPs) and Shared Socioeconomic Pathways (SSPs) widely used by the scientific community and in the reports from the International Panel on Climate Change (IPCC). Forcing data corresponding to the RCPs and SSPs are provided in `OSCAR` and can be created using the `load_all_scen` function in `oscar.fct_loadD`.
 
-A basic example of such usage, taken from Example 1, is given below. It first performs a historical simulation from 1750 to 2014, with the industrial era starting in 1750. Then, it performs a "future scenario" simulation, with emissions prescribed by the four RCP scenarios, between 2014 and 2100.
+A basic example of such usage, taken from the OSCAR documentation Example 1, is given below. It first performs a historical simulation from 1750 to 2014, with the industrial era starting in 1750. Then, it performs a "future scenario" simulation, with emissions prescribed by the four RCP scenarios, between 2014 and 2100.
 
 ```python
 from oscar.fct_wrap import run_model
