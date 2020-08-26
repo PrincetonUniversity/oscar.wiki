@@ -5,7 +5,7 @@
     * [Modelling physical processes](Modelling-physical-processes)
     * [Data dimensions](Data-dimensions)
     * [Modeled variables](Modeled-variables)    
-    * [Time invariant parameters such as albedo](Configuring-time-invariant-parameters-such-as-albedo) 
+    * [Time invariant parameters such as albedo](Time-invariant-parameters-such-as-albedo) 
     * [Description of regions](Description-of-regions)         
   * Usage
     * [Forcing data and running with custom emissions or land use scenarios](Running-with-custom-emissions-or-land-use-scenarios)   
