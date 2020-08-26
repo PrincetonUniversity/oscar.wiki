@@ -1,3 +1,5 @@
+The variables modeled in Oscar are accessible in the historical and forcing `Out` `DataSet`s output by `run_model`. The variables that are to be included here are set with the `var_keep` argument in `run_model`.
+
 Each of the model's variable is defined through a `Process` object; and a `Model` object is essentially a collection of connected processes. Prognostic variables (i.e. state variables) are those defined through a time-differential equation, while diagnostic variables are defined at any time _t_ as a function of prognostic variables and/or other diagnostic variables at that same time _t_. When solving, at every single timestep, the model first solves all prognostic variables, and only then calculates the diagnostic variables. Assuming `OSCAR` has been imported, a list of the model's variables can be displayed with `OSCAR.proc_all`, or somewhat equivalently with `OSCAR.var_mid | OSCAR.var_out`. Prognostic and diagnostic variables can be displayed with `OSCAR.var_prog` and `OSCAR.var_diag`, respectively. More information on each variable/process is available in `core_fct.fct_process`.
 
 | In code | In papers | Units | Dims | Prog? |
