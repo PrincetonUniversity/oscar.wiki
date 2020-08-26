@@ -34,14 +34,14 @@ from oscar.fct_wrap import run_model
 from oscar.fct_process import OSCAR
 from oscar.fct_loadD import load_all_scen
 
-## load RCP-specific drivers
-For_rcp = load_all_scen(mod_region='RCP_5reg', group_scen=['RCP2.6', 'RCP4.5', 'RCP6.0', 'RCP8.5'], LCC='gross')
+## use the `load_all_scen` function (found in `oscar.fct_loadD`) to load the forcings of the RCPs scenarios 
+For_rcp = load_all_scen(group_scen=['RCP2.6', 'RCP4.5', 'RCP6.0', 'RCP8.5'], LCC='gross', mod_region='RCP_5reg')
 
-## we want to output all the variables that are solved for in the simulation
+## we keep all the variables that are solved for in the simulation (not done by default)
 var_keep = list(OSCAR._processes.keys())
 
 ## run the model and save output
 model_output = run_model(OSCAR, (1750, 1750, 2014, 2100), For1=For_rcp, mod_region='RCP_5reg', output=True, var_keep=var_keep,)
 ```
 
-The `mod_region` parameter specifies the method by which parts of the globe are partitioned into regions when defining emissions and regional properties. An explanation of the regions is given on the [Regions](Description-of-regions) page.
+Note: The `mod_region` parameter specifies the method by which parts of the globe are partitioned into regions when defining emissions and regional properties. An explanation of the regions is given on the [Regions](Description-of-regions) page.
