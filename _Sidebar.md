@@ -8,6 +8,6 @@
     * [Description of regions](Description-of-regions)    
   * Usage
     * [Forcing data and running with custom emissions or land use scenarios](Running-with-custom-emissions-or-land-use-scenarios)
-    * [Configuring time invariant parameters such as albedo](Configuring-the-albedo-and-other-time-invariant-parameters)  
+    * [Configuring time invariant parameters such as albedo](Configuring-time-invariant-parameters-such-as-albedo)  
   * [Analyzing output](Analyzing-output)
   * [Tools for ENV367](Tools-for-ENV367)
