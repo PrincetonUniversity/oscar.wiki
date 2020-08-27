@@ -2,6 +2,8 @@ Time-invariant parameters, such as the surface albedo, are specified in the `Par
 
 ### Parameters
 
+Refer to Gasser et al 2017 for the full name of model parameters (Table 3).
+
 Parameters are implicitly defined when creating a model's processes. When OSCAR is run, it does not check whether the needed parameters are actually provided in the `Par` argument. Primary parameters can be loaded with the `load_all_param` function defined in `core_fct.fct_loadP`. Many parameters have several possible values, and these different configurations are defined along the various `mod_` dimensions of the dataset containing the primary parameters. Sets of randomly drawn parameters for Monte Carlo runs can be generated using the `generate_config` function defined in `core_fct.fct_genMC`. More information on each parameter is available in `core_fct.fct_loadP`.
 
 | In code | In papers | Units | Dims | Mods
