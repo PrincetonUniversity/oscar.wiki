@@ -15,4 +15,4 @@ ax.set_xlabel('year')
 ax.set_ylabel('E_CH4 [TgC/yr]')
 ```
 
-[[https://github.com/danjruth/OSCAR/blob/master/figures/E_CH4.PNG]]
+[[https://github.com/PrincetonUniversity/OSCAR/blob/master/figures/E_CH4.PNG]]
