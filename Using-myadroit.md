@@ -1,7 +1,7 @@
 These are the steps to run a Jupyter notebook given to you in the
 class on the cluster `myadroit`:
 
-1.  Make sure you are connected through the VPN.
+1.  Make sure you are connected through the VPN, i.e. Global Protect must be `connected`
 2.  In a browser connect to <https://myadroit.princeton.edu> and enter
     your Princeton credentials:
     ![img](./graphics/1-myadroit-login.gif)
