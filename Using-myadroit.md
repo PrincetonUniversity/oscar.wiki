@@ -1,8 +1,3 @@
-
-# Table of Contents
-
-
-
 These are the steps to run a Jupyter notebook given to you in the
 class on the cluster `myadroit`:
 
