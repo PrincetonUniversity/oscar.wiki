@@ -41,7 +41,10 @@ For['E_SO2'] = xr.zeros_like(For['E_SO2'])
 # rename the scenario, since it is no longer quite RCP8.5
 For = For.assign_coords(scen=['RCP8.5_noSO2'])
 
+# make a list of all OSCAR variables that we will ask the model to keep as output it. 
+# You could also make your own list of variables and only save these ones.
+var_keep = list(OSCAR._processes.keys()) 
+
 # run the model with this custom forcing data
-var_keep = list(OSCAR._processes.keys())
 model_output = run_model(OSCAR, (1750, 1750, 2014, 2100), For1=For , mod_region='RCP_5reg', output=True, nt=4, var_keep=var_keep)
 ```
