@@ -43,13 +43,13 @@ from oscar.fct_process import OSCAR
 from oscar.fct_loadD import load_all_scen
 
 ## use the `load_all_scen` function to generate the forcings of the future scenarios (here the RCPs)
-For_rcp = load_all_scen(group_scen=['RCP2.6', 'RCP4.5', 'RCP6.0', 'RCP8.5'], LCC='gross', mod_region='RCP_5reg')
+For_rcp = load_all_scen(group_scen=['RCP2.6', 'RCP4.5', 'RCP6.0', 'RCP8.5'], mod_region='RCP_5reg')
 
 ## The following line allows to keep all the variables that are solved for in the simulation (not done by default)
 var_keep = list(OSCAR._processes.keys())
 
 ## run the model and save output
-model_output = run_model(OSCAR, (1750, 1750, 2014, 2100), For1=For_rcp, mod_region='RCP_5reg', output=True, var_keep=var_keep,)
+model_output = run_model(OSCAR, (1750, 1750, 2014, 2100), For1=For_rcp, mod_region='RCP_5reg', output=True, var_keep=var_keep, nmc=1)
 ```
 
 Notes: 
