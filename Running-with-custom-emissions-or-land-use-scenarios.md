@@ -33,7 +33,7 @@ from oscar.fct_loadD import load_all_scen
 from oscar.fct_wrap import run_model
 
 # load the RCP forcing data
-For = load_all_scen(mod_region='RCP_5reg', group_scen=['RCP8.5'], LCC='gross')
+For = load_all_scen(mod_region='RCP_5reg', group_scen=['RCP8.5'])
 
 # "turn off" the SO2 emissions by replacing them with 0s
 For['E_SO2'] = xr.zeros_like(For['E_SO2'])
