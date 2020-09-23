@@ -49,7 +49,7 @@ For_rcp = load_all_scen(group_scen=['RCP2.6', 'RCP4.5', 'RCP6.0', 'RCP8.5'], mod
 var_keep = list(OSCAR._processes.keys())
 
 ## run the model and save output
-model_output = run_model(OSCAR, (1750, 1750, 2014, 2100), For1=For_rcp, mod_region='RCP_5reg', output=True, var_keep=var_keep, nmc=1)
+model_output = run_model(OSCAR, (1750, 1750, 2014, 2100), For1=For_rcp, mod_region='RCP_5reg', output=True, var_keep=var_keep, nMC=1)
 ```
 
 Notes: 
