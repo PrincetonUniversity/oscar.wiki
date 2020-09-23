@@ -46,5 +46,5 @@ For = For.assign_coords(scen=['RCP8.5_noSO2'])
 var_keep = list(OSCAR._processes.keys()) 
 
 # run the model with this custom forcing data
-model_output = run_model(OSCAR, (1750, 1750, 2014, 2100), For1=For , mod_region='RCP_5reg', output=True, nt=4, var_keep=var_keep)
+model_output = run_model(OSCAR, (1750, 1750, 2014, 2100), For1=For , mod_region='RCP_5reg', nMC=1, output=True, nt=4, var_keep=var_keep)
 ```
