@@ -27,7 +27,7 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 | `D_rh2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{rh}_2" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
 | `D_nbp` | - ||  PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
 | `D_cveg` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{veg}" /> |Vegetation living biomass| PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
-| `D_csoil1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{soil1}" /> |Soil carbon pool| PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
+| `D_csoil1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{soil1}" /> || PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
 | `D_csoil2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{soil2}" /> || PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
 ||||||
 | `D_Fveg_bk` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,C_\mathrm{veg,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
@@ -68,19 +68,19 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 | `D_Cfroz` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{froz}" /> || PgC | `reg_pf` | **yes** |
 | `D_Cthaw` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{thaw}" /> || PgC | `reg_pf, box_thaw` | **yes** |
 ||||||
-| `D_CO2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{CO_2}" /> || ppm | - | **yes** |
+| `D_CO2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{CO_2}" /> |Atmospheric burden: carbon dioxide| ppm | - | **yes** |
 | `AF` | - || 1 | - ||
 | `kS` | - || yr<sup>-1</sup> | - ||
-| `RF_CO2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{CO_2}" /> || W m<sup>-2</sup> | - ||
+| `RF_CO2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{CO_2}" /> |Radiative forcing: carbon dioxide| W m<sup>-2</sup> | - ||
 ||||||
 | `D_Efire` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{fire}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_land` ||
 | `D_Ebb_nat` | - || Tg<i>X</i> yr<sup>-1</sup> | `reg_land, bio_land, spc_bb` ||
 | `D_Ebb_ant` | - || Tg<i>X</i> yr<sup>-1</sup> | `reg_land, bio_land, spc_bb` ||
 | `D_Ebb` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{bb }" /> || Tg<i>X</i> yr<sup>-1</sup> | `reg_land, bio_land, spc_bb` ||
 ||||||
-| `D_CH4_lag` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{CH_4}_\mathrm{lag}" /> || ppb | - | **yes** |
-| `D_N2O_lag` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{N_2O}_\mathrm{lag}" /> || ppb | - | **yes** |
-| `D_Xhalo_lag` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,X_\mathrm{lag}" /> || ppt | `spc_halo` | **yes** |
+| `D_CH4_lag` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{CH_4}_\mathrm{lag}" /> |Lagged concentration of methane| ppb | - | **yes** |
+| `D_N2O_lag` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{N_2O}_\mathrm{lag}" /> |Lagged concentration of nitrous oxide| ppb | - | **yes** |
+| `D_Xhalo_lag` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,X_\mathrm{lag}" /> |Lagged concentration of methane, nitrous oxide, or any HFC, PFC, or ODS| ppt | `spc_halo` | **yes** |
 ||||||
 | `D_Ta` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,T_A" /> || K | - ||
 | `D_f_Qa` | <img src="https://latex.codecogs.com/gif.latex?\frac{\Delta\!\,Q_A}{Q_{A,0}}" /> || 1 | - ||
@@ -89,96 +89,96 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 | `D_Fhv_CH4` | -  || TgC yr<sup>-1</sup> | - ||
 | `D_Fsoil_CH4` | - || TgC yr<sup>-1</sup> | - ||
 | `D_Focean_CH4` | - || TgC yr<sup>-1</sup> | - ||
-| `D_Fsink_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow}^\mathrm{CH_4}" /> || TgC yr<sup>-1</sup> | - ||
+| `D_Fsink_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow}^\mathrm{CH_4}" /> |Total atmospheric sink of methane| TgC yr<sup>-1</sup> | - ||
 | `D_Foxi_CH4` | - || PgC yr<sup>-1</sup> | - ||
 ||||||
-| `D_ewet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{wet}" /> || TgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land` ||
-| `D_Awet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,A_\mathrm{wet}" /> || Mha | `reg_land` ||
-| `D_Ewet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{wet}" /> || TgC yr<sup>-1</sup> | `reg_land` ||
+| `D_ewet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{wet}" /> |local, areal emissions of methane by wetlands| TgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land` ||
+| `D_Awet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,A_\mathrm{wet}" /> |Local wetland area extent| Mha | `reg_land` ||
+| `D_Ewet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{wet}" /> |Local emissions of methane by wetlands| TgC yr<sup>-1</sup> | `reg_land` ||
 ||||||
-| `D_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{CH_4}" /> || ppb | - | **yes** |
-| `tau_CH4` | - | yr | - ||
-| `RF_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{CH_4}" /> || W m<sup>-2</sup> | - ||
-| `RF_H2Os` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{H_2Os}" /> || W m<sup>-2</sup> | - ||
+| `D_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{CH_4}" /> |Atmospheric burden: methane| ppb | - | **yes** |
+| `tau_CH4` | - |Preindustrial atmospheric lifetime of methane| yr | - ||
+| `RF_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{CH_4}" /> |Radiative forcing: atmospheric methane| W m<sup>-2</sup> | - ||
+| `RF_H2Os` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{H_2Os}" /> |Radiative forcing: stratospheric water vapor| W m<sup>-2</sup> | - ||
 ||||||
 | `D_f_ageair` | - || 1 | - ||
 | `f_hv` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{h\nu}" /> || 1 | - ||
 | `D_Fhv_N2O` | -  || TgN yr<sup>-1</sup> | - ||
-| `D_Fsink_N2O` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow}^\mathrm{N_2O}" /> || TgN yr<sup>-1</sup> | - ||
+| `D_Fsink_N2O` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow}^\mathrm{N_2O}" /> |Total atmospheric sink of nitrous oxide| TgN yr<sup>-1</sup> | - ||
 ||||||
-| `D_N2O` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{N_2O}" /> || ppb | - | **yes** |
-| `tau_N2O` | - || yr | - ||
-| `RF_N2O` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{N_2O}" /> || W m<sup>-2</sup> | - ||
+| `D_N2O` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{N_2O}" /> |Atmospheric burden: nitrous oxide| ppb | - | **yes** |
+| `tau_N2O` | - |Preindustrial atmospheric lifetime of nitrous oxide| yr | - ||
+| `RF_N2O` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{N_2O}" /> |Radiative forcing: atmospheric nitrous oxide| W m<sup>-2</sup> | - ||
 ||||||
 | `D_Foh_Xhalo` | - || Gg yr<sup>-1</sup> | `spc_halo` ||
 | `D_Fhv_CH4` | -  || Gg yr<sup>-1</sup> | `spc_halo` ||
 | `D_Fother_CH4` | - || Gg yr<sup>-1</sup> | `spc_halo` ||
-| `D_Fsink_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow}^X" /> | Gg yr<sup>-1</sup> | `spc_halo` ||
+| `D_Fsink_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow}^X" /> |Total atmospheric methane sink| Gg yr<sup>-1</sup> | `spc_halo` ||
 ||||||
-| `D_Xhalo` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,X" /> | ppt | `spc_halo` | **yes** |
-| `RF_Xhalo` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^X" /> | W m<sup>-2</sup> | `spc_halo` ||
-| `RF_halo` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{halo}" /> | W m<sup>-2</sup> | - ||
+| `D_Xhalo` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,X" /> |Atmospheric concentration of any HFC, PFC or ODS| ppt | `spc_halo` | **yes** |
+| `RF_Xhalo` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^X" /> |Radiative forcing: by any HFC, PFC or ODS| W m<sup>-2</sup> | `spc_halo` ||
+| `RF_halo` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{halo}" /> |Radiative forcing: all halogenated compounds combined| W m<sup>-2</sup> | - ||
 ||||||
-| `D_O3t` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{O_3t}" /> | DU | - ||
-| `RF_O3t` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{O_3t}" /> | W m<sup>-2</sup> | - ||
+| `D_O3t` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{O_3t}" /> |Tropospheric ozone burden| DU | - ||
+| `RF_O3t` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{O_3t}" /> |Radiative forcing: tropospheric ozone| W m<sup>-2</sup> | - ||
 ||||||
-| `D_EESC` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{EESC}" /> | ppt | - ||
-| `D_O3s` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{O_3s}" /> | DU | - ||
-| `RF_O3s` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{O_3s}" /> | W m<sup>-2</sup> | - ||
+| `D_EESC` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{EESC}" /> || ppt | - ||
+| `D_O3s` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{O_3s}" /> |Stratospheric ozone burden| DU | - ||
+| `RF_O3s` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{O_3s}" /> |Radiative forcing: stratospheric ozone| W m<sup>-2</sup> | - ||
 ||||||
-| `D_Edms` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{DMS}" /> | TgS yr<sup>-1</sup> | - ||
-| `D_Ebvoc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{BVOC}" /> | Tg yr<sup>-1</sup> | - ||
-| `D_Edust` | - | Tg yr<sup>-1</sup> | - ||
-| `D_Esalt` | - | Tg yr<sup>-1</sup> | - ||
+| `D_Edms` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{DMS}" /> || TgS yr<sup>-1</sup> | - ||
+| `D_Ebvoc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{BVOC}" /> |Emissions of non-methane volatile organic compounds| Tg yr<sup>-1</sup> | - ||
+| `D_Edust` | - || Tg yr<sup>-1</sup> | - ||
+| `D_Esalt` | - || Tg yr<sup>-1</sup> | - ||
 ||||||
-| `D_SO4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{SO_4}" /> | Tg | - ||
-| `D_POA` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{POA}" /> | Tg | - ||
-| `D_BC` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{BC}" /> | Tg | - ||
-| `D_NO3` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{NO_3}" /> | Tg | - ||
-| `D_SOA` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{SOA}" /> | Tg | - ||
-| `D_Mdust` | - | Tg | - ||
-| `D_Msalt` | - | Tg | - ||
-| `RF_SO4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{SO_4}" /> | W m<sup>-2</sup> | - ||
-| `RF_POA` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{POA}" /> | W m<sup>-2</sup> | - ||
-| `RF_BC` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{BC}" /> | W m<sup>-2</sup> | - ||
-| `RF_NO3` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{NO_3}" /> | W m<sup>-2</sup> | - ||
-| `RF_SOA` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{SOA}" /> | W m<sup>-2</sup> | - ||
-| `RF_dust` | - | W m<sup>-2</sup> | - ||
-| `RF_salt` | - | W m<sup>-2</sup> | - ||
+| `D_SO4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{SO_4}" /> |Atmospheric burden: sulfate aerosols| Tg | - ||
+| `D_POA` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{POA}" /> |Atmospheric burden: primary organic aerosols| Tg | - ||
+| `D_BC` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{BC}" /> |Atmospheric burden: black carbon aerosols| Tg | - ||
+| `D_NO3` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{NO_3}" /> |Atmospheric burden: nitrate aerosols| Tg | - ||
+| `D_SOA` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{SOA}" /> |Atmospheric burden: secondary organic aerosols| Tg | - ||
+| `D_Mdust` | - || Tg | - ||
+| `D_Msalt` | - || Tg | - ||
+| `RF_SO4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{SO_4}" /> |Radiative forcing: sulfate aerosols| W m<sup>-2</sup> | - ||
+| `RF_POA` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{POA}" /> |Radiative forcing: primary organic aerosols| W m<sup>-2</sup> | - ||
+| `RF_BC` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{BC}" /> |Radiative forcing: black carbon aerosols| W m<sup>-2</sup> | - ||
+| `RF_NO3` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{NO_3}" /> |Radiative forcing: nitrate aerosols| W m<sup>-2</sup> | - ||
+| `RF_SOA` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{SOA}" /> |Radiative forcing: secondary organic aerosols| W m<sup>-2</sup> | - ||
+| `RF_dust` | - || W m<sup>-2</sup> | - ||
+| `RF_salt` | - || W m<sup>-2</sup> | - ||
 ||||||
-| `D_AERsol` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{AER}_\mathrm{sol}" /> | Tg | - ||
-| `RF_cloud1` | - | W m<sup>-2</sup> | - ||
-| `RF_cloud2` | - | W m<sup>-2</sup> | - ||
-| `RF_cloud` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{cloud}" /> | W m<sup>-2</sup> | - ||
+| `D_AERsol` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{AER}_\mathrm{sol}" /> || Tg | - ||
+| `RF_cloud1` | - || W m<sup>-2</sup> | - ||
+| `RF_cloud2` | - || W m<sup>-2</sup> | - ||
+| `RF_cloud` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{cloud}" /> |Radiative forcing: semi-direct and indirect effects of aerosols| W m<sup>-2</sup> | - ||
 ||||||
-| `RF_BCsnow` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{BCsnow}" /> | W m<sup>-2</sup> | - ||
+| `RF_BCsnow` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{BCsnow}" /> |Radiative forcing: black carbon deposition on snow| W m<sup>-2</sup> | - ||
 ||||||
-| `RF_lcc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{LCC}" /> | W m<sup>-2</sup> | - ||
+| `RF_lcc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{LCC}" /> |Radiative forcing: albedo change from land cover change| W m<sup>-2</sup> | - ||
 ||||||
-| `RF_nonCO2` | - | W m<sup>-2</sup> | - ||
-| `RF_wmghg` | - | W m<sup>-2</sup> | - ||
-| `RF_strat` | - | W m<sup>-2</sup> | - ||
-| `RF_scatter` | - | W m<sup>-2</sup> | - ||
-| `RF_absorb` | - | W m<sup>-2</sup> | - ||
-| `RF_AERtot` | - | W m<sup>-2</sup> | - ||
-| `RF_slcf` | - | W m<sup>-2</sup> | - ||
-| `RF_alb` | - | W m<sup>-2</sup> | - ||
-| `RF` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}" /> | W m<sup>-2</sup> | - ||
-| `RF_warm` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}_\mathrm{warm}" /> | W m<sup>-2</sup> | - ||
-| `RF_atm` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}_\mathrm{atm}" /> | W m<sup>-2</sup> | - ||
+| `RF_nonCO2` | - || W m<sup>-2</sup> | - ||
+| `RF_wmghg` | - |Radiative forcing: all well-mixed greenhouse gases combined| W m<sup>-2</sup> | - ||
+| `RF_strat` | - || W m<sup>-2</sup> | - ||
+| `RF_scatter` | - || W m<sup>-2</sup> | - ||
+| `RF_absorb` | - || W m<sup>-2</sup> | - ||
+| `RF_AERtot` | - || W m<sup>-2</sup> | - ||
+| `RF_slcf` | - || W m<sup>-2</sup> | - ||
+| `RF_alb` | - || W m<sup>-2</sup> | - ||
+| `RF` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}" /> |Total radiative forcing| W m<sup>-2</sup> | - ||
+| `RF_warm` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}_\mathrm{warm}" /> |Radiative forcing accounting for warming effacacies| W m<sup>-2</sup> | - ||
+| `RF_atm` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}_\mathrm{atm}" /> |Radiative forcing within the atmosphere| W m<sup>-2</sup> | - ||
 ||||||
-| `D_Tg` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,T_G" /> | K | - | **yes** |
-| `D_Td` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,T_D" /> | K | - | **yes** |
-| `d_Tg` | <img src="https://latex.codecogs.com/gif.latex?\textstyle{\frac{\mathrm{d}}{\mathrm{d}t}}T_G" /> | K yr<sup>-1</sup> | - |
-| `D_Tl` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,T_L" /> | K | `reg_land` ||
-| `D_To` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,T_S" /> | K | - ||
+| `D_Tg` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,T_G" /> |Global mean surface temperature| K | - | **yes** |
+| `D_Td` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,T_D" /> |Temperature of the deep ocean| K | - | **yes** |
+| `d_Tg` | <img src="https://latex.codecogs.com/gif.latex?\textstyle{\frac{\mathrm{d}}{\mathrm{d}t}}T_G" /> || K yr<sup>-1</sup> | - |
+| `D_Tl` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,T_L" /> |Local surface temperature| K | `reg_land` ||
+| `D_To` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,T_S" /> |Sea surface temperature| K | - ||
 ||||||
-| `D_Pg` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,P_G" /> | mm yr<sup>-1</sup> | - | **yes** |
-| `D_Pl` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,P_L" /> | mm yr<sup>-1</sup> | `reg_land` ||
+| `D_Pg` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,P_G" /> |Global yearly precipitation| mm yr<sup>-1</sup> | - | **yes** |
+| `D_Pl` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,P_L" /> |Local yearly precipitation| mm yr<sup>-1</sup> | `reg_land` ||
 ||||||
-| `D_OHC` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{OHC}" /> | ZJ | - | **yes** |
+| `D_OHC` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{OHC}" /> |Ocean heat content| ZJ | - | **yes** |
 ||||||
-| `D_pH` | - | 1 | - ||
+| `D_pH` | - |Ocean pH| 1 | - ||
 
 
 ### Parameters
