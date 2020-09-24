@@ -42,10 +42,10 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 | `D_Eharv_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{harv,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
 | `D_Egraz_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{graz,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
 | `D_Fmort1_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{mort1,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Fmort2_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{mort2,bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Fmort2_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{mort2,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
 | `D_Rh1_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{Rh}_\mathrm{1,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
 | `D_Fmet_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{met,bk}" /> ||PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Rh2_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{Rh}_\mathrm{2,bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Rh2_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{Rh}_\mathrm{2,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
 | `D_Ehwp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{hwp}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to, box_hwp` ||
 | `D_NBP_bk` | - || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
 | `D_Eluc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{LUC}" /> || PgC yr<sup>-1</sup> | - ||
