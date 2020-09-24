@@ -4,14 +4,14 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 
 | In code | In papers | Description | Units | Dimensions | Prog? |
 | --- | --- | --- | --- | --- |---|
-| `D_pCO2` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{pCO_2}" /> |CO_2| ppm | - ||
+| `D_pCO2` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{pCO_2}" /> |Carbon dioxide flux| ppm | - ||
  `D_mld` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,h_\mathrm{mld}" /> || m | - ||
-| `D_dic` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{dic}" /> || µmol kg<sup>-1</sup> | - ||
-| `D_Fin` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{in}" /> || PgC yr<sup>-1</sup> | `box_osurf` ||
-| `D_Fout` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{out}" /> || PgC yr<sup>-1</sup> | `box_osurf` ||
-| `D_Fcirc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{circ}" /> || PgC yr<sup>-1</sup> | `box_osurf` ||
+| `D_dic` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{dic}" /> |Oceanic dissolved inorganic carbon| µmol kg<sup>-1</sup> | - ||
+| `D_Fin` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{in}" /> |Oceanic input flux | PgC yr<sup>-1</sup> | `box_osurf` ||
+| `D_Fout` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{out}" /> |Oceanic output flux| PgC yr<sup>-1</sup> | `box_osurf` ||
+| `D_Fcirc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{circ}" /> |Surface to deep ocean flux| PgC yr<sup>-1</sup> | `box_osurf` ||
 | `D_Focean` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow\,ocean}" /> || PgC yr<sup>-1</sup> | - ||
-| `D_Cosurf` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{surf}" /> || PgC | - | **yes** |
+| `D_Cosurf` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{surf}" /> |Global surface ocean carbon perturbation| PgC | - | **yes** |
 ||||||
 | `f_fert` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{fert}" /> || 1 | `reg_land, bio_land` ||
 | `D_npp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{npp}" />|| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
