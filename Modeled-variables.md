@@ -4,115 +4,115 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 
 | In code | In papers | Description | Units | Dimensions | Prog? |
 | --- | --- | --- | --- | --- |---|
-| `D_pCO2` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{pCO_2}" /> | ppm | - ||
- `D_mld` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,h_\mathrm{mld}" /> | m | - ||
-| `D_dic` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{dic}" /> | µmol kg<sup>-1</sup> | - ||
-| `D_Fin` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{in}" /> | PgC yr<sup>-1</sup> | `box_osurf` ||
-| `D_Fout` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{out}" /> | PgC yr<sup>-1</sup> | `box_osurf` ||
-| `D_Fcirc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{circ}" /> | PgC yr<sup>-1</sup> | `box_osurf` ||
-| `D_Focean` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow\,ocean}" /> | PgC yr<sup>-1</sup> | - ||
-| `D_Cosurf` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{surf}" /> | PgC | - | **yes** |
+| `D_pCO2` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{pCO_2}" /> || ppm | - ||
+ `D_mld` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,h_\mathrm{mld}" /> || m | - ||
+| `D_dic` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{dic}" /> || µmol kg<sup>-1</sup> | - ||
+| `D_Fin` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{in}" /> || PgC yr<sup>-1</sup> | `box_osurf` ||
+| `D_Fout` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{out}" /> || PgC yr<sup>-1</sup> | `box_osurf` ||
+| `D_Fcirc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{circ}" /> || PgC yr<sup>-1</sup> | `box_osurf` ||
+| `D_Focean` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow\,ocean}" /> || PgC yr<sup>-1</sup> | - ||
+| `D_Cosurf` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{surf}" /> || PgC | - | **yes** |
 ||||||
-| `f_fert` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{fert}" /> | 1 | `reg_land, bio_land` ||
-| `D_npp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{npp}" />| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `f_igni` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{igni}" /> | 1 | `reg_land, bio_land` ||
-| `D_efire` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{fire}" /> | PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_eharv` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{harv}" /> | PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_egraz` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{graz}" /> | PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_fmort1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{mort1}" /> | PgC Mha<sup>-1</sup> yr<sup>-1</sup> |`reg_land, bio_land` ||
-| `D_fmort2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{mort2}" /> | PgC Mha<sup>-1</sup> yr<sup>-1</sup> |`reg_land, bio_land` ||
-| `f_resp` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{resp}" /> | 1 | `reg_land, bio_land` ||
-| `D_rh1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{rh}_1" /> | PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_fmet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{met}" /> |  PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_rh2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{rh}_2" /> | PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `f_fert` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{fert}" /> || 1 | `reg_land, bio_land` ||
+| `D_npp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{npp}" />|| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `f_igni` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{igni}" /> || 1 | `reg_land, bio_land` ||
+| `D_efire` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{fire}" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_eharv` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{harv}" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_egraz` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{graz}" /> | |PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_fmort1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{mort1}" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> |`reg_land, bio_land` ||
+| `D_fmort2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{mort2}" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> |`reg_land, bio_land` ||
+| `f_resp` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{resp}" /> || 1 | `reg_land, bio_land` ||
+| `D_rh1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{rh}_1" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_fmet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{met}" /> ||  PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_rh2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{rh}_2" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
 | `D_nbp` | - |  PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_cveg` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{veg}" /> | PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
-| `D_csoil1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{soil1}" /> | PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
-| `D_csoil2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{soil2}" /> | PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
+| `D_cveg` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{veg}" /> || PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
+| `D_csoil1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{soil1}" /> || PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
+| `D_csoil2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{soil2}" /> || PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
 ||||||
-| `D_Fveg_bk` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,C_\mathrm{veg,bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Fsoil1_bk` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,C_\mathrm{soil1,bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Fsoil2_bk` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,C_\mathrm{soil2,bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Fslash` | - | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Fslash1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{slash1}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Fslash2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{slash2}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Fhwp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{hwp}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to, box_hwp` ||
-| `D_NPP_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{NPP}_\mathrm{bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Efire_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{fire,bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Eharv_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{harv,bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Egraz_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{graz,bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Fmort1_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{mort1,bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Fveg_bk` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,C_\mathrm{veg,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Fsoil1_bk` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,C_\mathrm{soil1,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Fsoil2_bk` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,C_\mathrm{soil2,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Fslash` | - || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Fslash1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{slash1}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Fslash2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{slash2}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Fhwp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{hwp}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to, box_hwp` ||
+| `D_NPP_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{NPP}_\mathrm{bk}" /> ||PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Efire_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{fire,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Eharv_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{harv,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Egraz_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{graz,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Fmort1_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{mort1,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
 | `D_Fmort2_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{mort2,bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Rh1_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{Rh}_\mathrm{1,bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Fmet_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{met,bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Rh1_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{Rh}_\mathrm{1,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Fmet_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{met,bk}" /> ||PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
 | `D_Rh2_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{Rh}_\mathrm{2,bk}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Ehwp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{hwp}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to, box_hwp` ||
-| `D_NBP_bk` | - | PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
-| `D_Eluc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{LUC}" /> | PgC yr<sup>-1</sup> | - ||
-| `D_Fland` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow\,land}" /> | PgC yr<sup>-1</sup> | - ||
-| `D_Aland` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,A" />  | Mha | `reg_land, bio_land` | **yes** |
-| `D_Cveg_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{veg,bk}" /> | PgC | `reg_land, bio_from, bio_to` | **yes** |
-| `D_Csoil1_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{soil1,bk}" /> | PgC | `reg_land, bio_from, bio_to` | **yes** |
-| `D_Csoil2_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{soil2,bk}" /> | PgC | `reg_land, bio_from, bio_to` | **yes** |
-| `D_Chwp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{hwp}" /> | PgC | `reg_land, bio_from, bio_to, box_hwp` | **yes** |
+| `D_Ehwp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{hwp}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to, box_hwp` ||
+| `D_NBP_bk` | - || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
+| `D_Eluc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{LUC}" /> || PgC yr<sup>-1</sup> | - ||
+| `D_Fland` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow\,land}" /> || PgC yr<sup>-1</sup> | - ||
+| `D_Aland` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,A" />  || Mha | `reg_land, bio_land` | **yes** |
+| `D_Cveg_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{veg,bk}" /> || PgC | `reg_land, bio_from, bio_to` | **yes** |
+| `D_Csoil1_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{soil1,bk}" /> || PgC | `reg_land, bio_from, bio_to` | **yes** |
+| `D_Csoil2_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{soil2,bk}" /> || PgC | `reg_land, bio_from, bio_to` | **yes** |
+| `D_Chwp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{hwp}" /> || PgC | `reg_land, bio_from, bio_to, box_hwp` | **yes** |
 ||||||
-| `f_resp_pf` | - | 1 | `reg_pf` ||
-| `D_pthaw_bar` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\bar{p}_\mathrm{thaw}" /> | 1 | `reg_pf` ||
-| `d_pthaw` | <img src="https://latex.codecogs.com/gif.latex?\textstyle{\frac{\mathrm{d}}{\mathrm{d}t}}p_\mathrm{thaw}" /> | yr<sup>-1</sup> | `reg_pf` ||
-| `D_pthaw` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,p_\mathrm{thaw}" /> | 1 | `reg_pf` | **yes** |
-| `D_Fthaw` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{thaw}" /> | PgC yr<sup>-1</sup> | `reg_pf` ||
-| `D_Ethaw` | - | PgC yr<sup>-1</sup> | `reg_pf, box_thaw` ||
-| `D_Epf` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{pf}" /> | PgC yr<sup>-1</sup> | `reg_pf` ||
-| `D_Epf_CO2` | - | PgC yr<sup>-1</sup> | `reg_pf` ||
-| `D_Epf_CH4` | - | TgC yr<sup>-1</sup> | `reg_pf` ||
-| `D_Cfroz` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{froz}" /> | PgC | `reg_pf` | **yes** |
-| `D_Cthaw` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{thaw}" /> | PgC | `reg_pf, box_thaw` | **yes** |
+| `f_resp_pf` | - || 1 | `reg_pf` ||
+| `D_pthaw_bar` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\bar{p}_\mathrm{thaw}" /> || 1 | `reg_pf` ||
+| `d_pthaw` | <img src="https://latex.codecogs.com/gif.latex?\textstyle{\frac{\mathrm{d}}{\mathrm{d}t}}p_\mathrm{thaw}" /> || yr<sup>-1</sup> | `reg_pf` ||
+| `D_pthaw` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,p_\mathrm{thaw}" /> || 1 | `reg_pf` | **yes** |
+| `D_Fthaw` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{thaw}" /> || PgC yr<sup>-1</sup> | `reg_pf` ||
+| `D_Ethaw` | - || PgC yr<sup>-1</sup> | `reg_pf, box_thaw` ||
+| `D_Epf` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{pf}" /> || PgC yr<sup>-1</sup> | `reg_pf` ||
+| `D_Epf_CO2` | - || PgC yr<sup>-1</sup> | `reg_pf` ||
+| `D_Epf_CH4` | - || TgC yr<sup>-1</sup> | `reg_pf` ||
+| `D_Cfroz` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{froz}" /> || PgC | `reg_pf` | **yes** |
+| `D_Cthaw` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{thaw}" /> || PgC | `reg_pf, box_thaw` | **yes** |
 ||||||
-| `D_CO2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{CO_2}" /> | ppm | - | **yes** |
-| `AF` | - | 1 | - ||
-| `kS` | - | yr<sup>-1</sup> | - ||
-| `RF_CO2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{CO_2}" /> | W m<sup>-2</sup> | - ||
+| `D_CO2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{CO_2}" /> || ppm | - | **yes** |
+| `AF` | - || 1 | - ||
+| `kS` | - || yr<sup>-1</sup> | - ||
+| `RF_CO2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{CO_2}" /> || W m<sup>-2</sup> | - ||
 ||||||
-| `D_Efire` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{fire}" /> | PgC yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_Ebb_nat` | - | Tg<i>X</i> yr<sup>-1</sup> | `reg_land, bio_land, spc_bb` ||
-| `D_Ebb_ant` | - | Tg<i>X</i> yr<sup>-1</sup> | `reg_land, bio_land, spc_bb` ||
-| `D_Ebb` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{bb }" /> | Tg<i>X</i> yr<sup>-1</sup> | `reg_land, bio_land, spc_bb` ||
+| `D_Efire` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{fire}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_Ebb_nat` | - || Tg<i>X</i> yr<sup>-1</sup> | `reg_land, bio_land, spc_bb` ||
+| `D_Ebb_ant` | - || Tg<i>X</i> yr<sup>-1</sup> | `reg_land, bio_land, spc_bb` ||
+| `D_Ebb` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{bb }" /> || Tg<i>X</i> yr<sup>-1</sup> | `reg_land, bio_land, spc_bb` ||
 ||||||
-| `D_CH4_lag` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{CH_4}_\mathrm{lag}" /> | ppb | - | **yes** |
-| `D_N2O_lag` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{N_2O}_\mathrm{lag}" /> | ppb | - | **yes** |
-| `D_Xhalo_lag` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,X_\mathrm{lag}" /> | ppt | `spc_halo` | **yes** |
+| `D_CH4_lag` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{CH_4}_\mathrm{lag}" /> || ppb | - | **yes** |
+| `D_N2O_lag` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{N_2O}_\mathrm{lag}" /> || ppb | - | **yes** |
+| `D_Xhalo_lag` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,X_\mathrm{lag}" /> || ppt | `spc_halo` | **yes** |
 ||||||
-| `D_Ta` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,T_A" /> | K | - ||
-| `D_f_Qa` | <img src="https://latex.codecogs.com/gif.latex?\frac{\Delta\!\,Q_A}{Q_{A,0}}" /> | 1 | - ||
-| `f_kOH` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{OH}" /> | 1 | - ||
-| `D_Foh_CH4` | - | TgC yr<sup>-1</sup> | - ||
-| `D_Fhv_CH4` | -  | TgC yr<sup>-1</sup> | - ||
-| `D_Fsoil_CH4` | - | TgC yr<sup>-1</sup> | - ||
-| `D_Focean_CH4` | - | TgC yr<sup>-1</sup> | - ||
-| `D_Fsink_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow}^\mathrm{CH_4}" /> | TgC yr<sup>-1</sup> | - ||
-| `D_Foxi_CH4` | - | PgC yr<sup>-1</sup> | - ||
+| `D_Ta` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,T_A" /> || K | - ||
+| `D_f_Qa` | <img src="https://latex.codecogs.com/gif.latex?\frac{\Delta\!\,Q_A}{Q_{A,0}}" /> || 1 | - ||
+| `f_kOH` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{OH}" /> || 1 | - ||
+| `D_Foh_CH4` | - || TgC yr<sup>-1</sup> | - ||
+| `D_Fhv_CH4` | -  || TgC yr<sup>-1</sup> | - ||
+| `D_Fsoil_CH4` | - || TgC yr<sup>-1</sup> | - ||
+| `D_Focean_CH4` | - || TgC yr<sup>-1</sup> | - ||
+| `D_Fsink_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow}^\mathrm{CH_4}" /> || TgC yr<sup>-1</sup> | - ||
+| `D_Foxi_CH4` | - || PgC yr<sup>-1</sup> | - ||
 ||||||
-| `D_ewet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{wet}" /> | TgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land` ||
-| `D_Awet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,A_\mathrm{wet}" /> | Mha | `reg_land` ||
-| `D_Ewet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{wet}" /> | TgC yr<sup>-1</sup> | `reg_land` ||
+| `D_ewet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{wet}" /> || TgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land` ||
+| `D_Awet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,A_\mathrm{wet}" /> || Mha | `reg_land` ||
+| `D_Ewet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{wet}" /> || TgC yr<sup>-1</sup> | `reg_land` ||
 ||||||
-| `D_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{CH_4}" /> | ppb | - | **yes** |
+| `D_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{CH_4}" /> || ppb | - | **yes** |
 | `tau_CH4` | - | yr | - ||
-| `RF_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{CH_4}" /> | W m<sup>-2</sup> | - ||
-| `RF_H2Os` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{H_2Os}" /> | W m<sup>-2</sup> | - ||
+| `RF_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{CH_4}" /> || W m<sup>-2</sup> | - ||
+| `RF_H2Os` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{H_2Os}" /> || W m<sup>-2</sup> | - ||
 ||||||
-| `D_f_ageair` | - | 1 | - ||
-| `f_hv` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{h\nu}" /> | 1 | - ||
-| `D_Fhv_N2O` | -  | TgN yr<sup>-1</sup> | - ||
-| `D_Fsink_N2O` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow}^\mathrm{N_2O}" /> | TgN yr<sup>-1</sup> | - ||
+| `D_f_ageair` | - || 1 | - ||
+| `f_hv` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{h\nu}" /> || 1 | - ||
+| `D_Fhv_N2O` | -  || TgN yr<sup>-1</sup> | - ||
+| `D_Fsink_N2O` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow}^\mathrm{N_2O}" /> || TgN yr<sup>-1</sup> | - ||
 ||||||
-| `D_N2O` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{N_2O}" /> | ppb | - | **yes** |
-| `tau_N2O` | - | yr | - ||
-| `RF_N2O` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{N_2O}" /> | W m<sup>-2</sup> | - ||
+| `D_N2O` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{N_2O}" /> || ppb | - | **yes** |
+| `tau_N2O` | - || yr | - ||
+| `RF_N2O` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{N_2O}" /> || W m<sup>-2</sup> | - ||
 ||||||
-| `D_Foh_Xhalo` | - | Gg yr<sup>-1</sup> | `spc_halo` ||
-| `D_Fhv_CH4` | -  | Gg yr<sup>-1</sup> | `spc_halo` ||
-| `D_Fother_CH4` | - | Gg yr<sup>-1</sup> | `spc_halo` ||
+| `D_Foh_Xhalo` | - || Gg yr<sup>-1</sup> | `spc_halo` ||
+| `D_Fhv_CH4` | -  || Gg yr<sup>-1</sup> | `spc_halo` ||
+| `D_Fother_CH4` | - || Gg yr<sup>-1</sup> | `spc_halo` ||
 | `D_Fsink_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow}^X" /> | Gg yr<sup>-1</sup> | `spc_halo` ||
 ||||||
 | `D_Xhalo` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,X" /> | ppt | `spc_halo` | **yes** |
