@@ -21,13 +21,13 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 | `D_egraz` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{graz}" /> |Grazing flux (land to biosphere)|PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
 | `D_fmort1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{mort1}" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> |`reg_land, bio_land` ||
 | `D_fmort2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{mort2}" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> |`reg_land, bio_land` ||
-| `f_resp` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{resp}" /> |Respiration flux (to atmosphere)| 1 | `reg_land, bio_land` ||
+| `f_resp` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{resp}" /> |Respiration function| 1 | `reg_land, bio_land` ||
 | `D_rh1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{rh}_1" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_fmet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{met}" /> ||  PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_fmet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{met}" /> |Litter carbon metabolized to soil organic carbon|  PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
 | `D_rh2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{rh}_2" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_nbp` | - |  PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_cveg` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{veg}" /> || PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
-| `D_csoil1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{soil1}" /> || PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
+| `D_nbp` | - ||  PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_cveg` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{veg}" /> |Vegetation living biomass| PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
+| `D_csoil1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{soil1}" /> |Soil carbon pool| PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
 | `D_csoil2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{soil2}" /> || PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
 ||||||
 | `D_Fveg_bk` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,C_\mathrm{veg,bk}" /> || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
