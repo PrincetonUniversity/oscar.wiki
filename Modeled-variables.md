@@ -16,9 +16,9 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 | `f_fert` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{fert}" /> |Fertilization function for CO2 fixation| 1 | `reg_land, bio_land` ||
 | `D_npp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{npp}" />|Net primary productivity| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
 | `f_igni` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{igni}" /> |Fire intensity function| 1 | `reg_land, bio_land` ||
-| `D_efire` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{fire}" /> |Fire flux (land to atmosphere)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_eharv` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{harv}" /> |Harvest flux (land to biosphere)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_egraz` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{graz}" /> |Grazing flux (land to biosphere)|PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_efire` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{fire}" /> |Fire emissions flux (land to atmosphere)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_eharv` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{harv}" /> |Harvest emissions flux (land to biosphere)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_egraz` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{graz}" /> |Grazing emissions flux (land to biosphere)|PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
 | `D_fmort1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{mort1}" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> |`reg_land, bio_land` ||
 | `D_fmort2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{mort2}" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> |`reg_land, bio_land` ||
 | `f_resp` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{resp}" /> |Respiration function| 1 | `reg_land, bio_land` ||
