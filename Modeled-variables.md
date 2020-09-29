@@ -50,7 +50,7 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 | `D_NBP_bk` | - || PgC yr<sup>-1</sup> | `reg_land, bio_from, bio_to` ||
 | `D_Eluc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,E_\mathrm{LUC}" /> |land-use change emissions| PgC yr<sup>-1</sup> | - ||
 | `D_Fland` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow\,land}" /> |land carbon sink| PgC yr<sup>-1</sup> | - ||
-| `D_Aland` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,A" />  || Mha | `reg_land, bio_land` | **yes** |
+| `D_Aland` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,A" />  |biome area| Mha | `reg_land, bio_land` | **yes** |
 | `D_Cveg_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{veg,bk}" /> || PgC | `reg_land, bio_from, bio_to` | **yes** |
 | `D_Csoil1_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{soil1,bk}" /> || PgC | `reg_land, bio_from, bio_to` | **yes** |
 | `D_Csoil2_bk` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{soil2,bk}" /> || PgC | `reg_land, bio_from, bio_to` | **yes** |
