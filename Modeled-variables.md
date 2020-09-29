@@ -14,7 +14,7 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 | `D_Cosurf` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{surf}" /> |Global surface ocean carbon perturbation| PgC | - | **yes** |
 ||||||
 | `f_fert` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{fert}" /> |Fertilization function for CO2 fixation| 1 | `reg_land, bio_land` ||
-| `D_npp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{npp}" />|Net primary productivity| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_npp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{npp}" />|Net biome productivity| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
 | `f_igni` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{igni}" /> |Fire intensity function| 1 | `reg_land, bio_land` ||
 | `D_efire` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{fire}" /> |Fire flux (land to atmosphere)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
 | `D_eharv` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{harv}" /> |Harvest flux (land to biosphere)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
