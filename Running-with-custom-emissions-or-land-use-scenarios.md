@@ -1,26 +1,26 @@
 Custom scenarios can be run using the `run_model` wrapper by changing the forcing `DataSet` supplied to the `For1` parameter. The following table gives the various drivers that the model considers. The drivers are compromised of those defining emissions (those starting with `E`), those defining changes in land use and land coverage (those starting with `d`), and those related to the radiative forcing (those starting with `RF`).
 
-| In code | In papers | Units | Dims |
-| --- | --- | --- | --- |
-| `Eff` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{FF}" /> | PgC yr<sup>-1</sup> | `year, reg_land` |
-| `E_CH4` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{CH_4}" /> | TgC yr<sup>-1</sup> | `year, reg_land` |
-| `E_N2O` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{N_2O}" /> | TgN yr<sup>-1</sup> | `year, reg_land` |
-| `E_Xhalo` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{X}" /> | Gg yr<sup>-1</sup> | `year, reg_land, spc_halo` |
-| `E_NOX` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{NO_x}" /> | TgN yr<sup>-1</sup> | `year, reg_land` |
-| `E_CO` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{CO}" /> | TgC yr<sup>-1</sup> | `year, reg_land` |
-| `E_VOC` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{VOC}" /> | Tg yr<sup>-1</sup> | `year, reg_land` |
-| `E_SO2` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{SO_2}" /> | TgS yr<sup>-1</sup> | `year, reg_land` |
-| `E_NH3` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{NH_3}" /> | TgN yr<sup>-1</sup> | `year, reg_land` |
-| `E_OC` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{OC}" /> | TgC yr<sup>-1</sup> | `year, reg_land` |
-| `E_BC` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{BC}" /> | TgC yr<sup>-1</sup> | `year, reg_land` |
+| In code | In papers |Description| Units | Dims |
+| --- | --- | --- | --- | --- |
+| `Eff` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{FF}" /> |Emissions of carbon dioxide from fossil-fuel burning and industry| PgC yr<sup>-1</sup> | `year, reg_land` |
+| `E_CH4` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{CH_4}" /> |Emissions of methane| TgC yr<sup>-1</sup> | `year, reg_land` |
+| `E_N2O` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{N_2O}" /> |Emissions of nitrous oxide| TgN yr<sup>-1</sup> | `year, reg_land` |
+| `E_Xhalo` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{X}" /> |Emissions of halogenated compounds| Gg yr<sup>-1</sup> | `year, reg_land, spc_halo` |
+| `E_NOX` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{NO_x}" /> |Emissions of nitrogen oxides| TgN yr<sup>-1</sup> | `year, reg_land` |
+| `E_CO` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{CO}" /> |Emissions of carbon monoxide| TgC yr<sup>-1</sup> | `year, reg_land` |
+| `E_VOC` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{VOC}" /> |Emissions of non-methane volatile organic compounds| Tg yr<sup>-1</sup> | `year, reg_land` |
+| `E_SO2` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{SO_2}" /> |Emissions of sulfur dioxide| TgS yr<sup>-1</sup> | `year, reg_land` |
+| `E_NH3` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{NH_3}" /> |Emissions of ammonia| TgN yr<sup>-1</sup> | `year, reg_land` |
+| `E_OC` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{OC}" /> |Emissions of organic carbon| TgC yr<sup>-1</sup> | `year, reg_land` |
+| `E_BC` | <img src="https://latex.codecogs.com/gif.latex?E_\mathrm{BC}" /> |Emissions of black carbon| TgC yr<sup>-1</sup> | `year, reg_land` |
 ||||
-| `d_Acover` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,A" /> | Mha yr<sup>-1</sup> | `year, reg_land, bio_from, bio_to` |
-| `d_Hwood` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,H" /> | PgC yr<sup>-1</sup> | `year, reg_land, bio_land` |
-| `d_Ashift` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,S" /> | Mha yr<sup>-1</sup> | `year, reg_land, bio_from, bio_to` |
+| `d_Acover` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,A" /> |Land cover change (human-induced transition from one biome to another)| Mha yr<sup>-1</sup> | `year, reg_land, bio_from, bio_to` |
+| `d_Hwood` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,H" /> |Wood harvest (extracting woody biomass without changing land cover)| PgC yr<sup>-1</sup> | `year, reg_land, bio_land` |
+| `d_Ashift` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,S" /> |Shifting cultivation (transition from one natural biome to another anthropogenic one)| Mha yr<sup>-1</sup> | `year, reg_land, bio_from, bio_to` |
 ||||
-| `RF_contr` | <img src="https://latex.codecogs.com/gif.latex?\mathrm{RF}_\mathrm{con}" /> | W m<sup>-2</sup> | `year` |
-| `RF_volc` | <img src="https://latex.codecogs.com/gif.latex?\mathrm{RF}_\mathrm{volc}" /> | W m<sup>-2</sup> | `year` |
-| `RF_solar` | <img src="https://latex.codecogs.com/gif.latex?\mathrm{RF}_\mathrm{solar}" /> | W m<sup>-2</sup> | `year` |
+| `RF_contr` | <img src="https://latex.codecogs.com/gif.latex?\mathrm{RF}_\mathrm{con}" /> |Radiative forcing from contrails and human-induced cirrus clouds| W m<sup>-2</sup> | `year` |
+| `RF_volc` | <img src="https://latex.codecogs.com/gif.latex?\mathrm{RF}_\mathrm{volc}" /> |Natural radiative forcing from volcanic activity| W m<sup>-2</sup> | `year` |
+| `RF_solar` | <img src="https://latex.codecogs.com/gif.latex?\mathrm{RF}_\mathrm{solar}" /> |Natural radiative forcing from solar irradiance| W m<sup>-2</sup> | `year` |
 
 
 ## Modifying the drivers
