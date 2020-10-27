@@ -111,9 +111,9 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 | `RF_N2O` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^\mathrm{N_2O}" /> |Radiative forcing: atmospheric nitrous oxide| W m<sup>-2</sup> | - ||
 ||||||
 | `D_Foh_Xhalo` | - |Xhalo hydroxyl sink| Gg yr<sup>-1</sup> | `spc_halo` ||
-| `D_Fhv_CH4` | -  || Gg yr<sup>-1</sup> | `spc_halo` ||
-| `D_Fother_CH4` | - || Gg yr<sup>-1</sup> | `spc_halo` ||
-| `D_Fsink_CH4` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow}^X" /> |Total atmospheric methane sink| Gg yr<sup>-1</sup> | `spc_halo` ||
+| `D_Fhv_Xhalo` | -  |Xhalo stratospheric sink| Gg yr<sup>-1</sup> | `spc_halo` ||
+| `D_Fother_Xhalo` | - |Xhalo other (constant) sinks| Gg yr<sup>-1</sup> | `spc_halo` ||
+| `D_Fsink_Xhalo` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow}^X" /> |Xhalo total atmospheric sink| Gg yr<sup>-1</sup> | `spc_halo` ||
 ||||||
 | `D_Xhalo` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,X" /> |Atmospheric concentration of any HFC, PFC or ODS| ppt | `spc_halo` | **yes** |
 | `RF_Xhalo` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{RF}^X" /> |Radiative forcing: by any HFC, PFC or ODS| W m<sup>-2</sup> | `spc_halo` ||
