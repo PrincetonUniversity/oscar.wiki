@@ -5,27 +5,27 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 | In code | In papers | Description | Units | Dimensions | Prog? |
 | --- | --- | --- | --- | --- |---|
 | `D_pCO2` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{pCO_2}" /> |partial pressure of CO2 at sea surface| ppm | - ||
- `D_mld` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,h_\mathrm{mld}" /> || m | - ||
-| `D_dic` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{dic}" /> |Oceanic dissolved inorganic carbon| µmol kg<sup>-1</sup> | - ||
-| `D_Fin` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{in}" /> |Oceanic input flux | PgC yr<sup>-1</sup> | `box_osurf` ||
-| `D_Fout` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{out}" /> |Oceanic output flux| PgC yr<sup>-1</sup> | `box_osurf` ||
-| `D_Fcirc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{circ}" /> |Surface to deep ocean flux| PgC yr<sup>-1</sup> | `box_osurf` ||
-| `D_Focean` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow\,ocean}" /> || PgC yr<sup>-1</sup> | - ||
-| `D_Cosurf` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{surf}" /> |Global surface ocean carbon perturbation| PgC | - | **yes** |
+ `D_mld` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,h_\mathrm{mld}" /> |mixed-layer depth| m | - ||
+| `D_dic` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{dic}" /> |surface-layer dissolved inorganic carbon| µmol kg<sup>-1</sup> | - ||
+| `D_Fin` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{in}" /> |ingoing flux to the surface ocean | PgC yr<sup>-1</sup> | `box_osurf` ||
+| `D_Fout` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{out}" /> |outgoing flux from the surface ocean| PgC yr<sup>-1</sup> | `box_osurf` ||
+| `D_Fcirc` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{circ}" /> |partial pressure of CO2 at sea surface| PgC yr<sup>-1</sup> | `box_osurf` ||
+| `D_Focean` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{\downarrow\,ocean}" /> |ocean carbon sink| PgC yr<sup>-1</sup> | - ||
+| `D_Cosurf` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,C_\mathrm{surf}" /> |surface ocean carbon stock| PgC | - | **yes** |
 ||||||
-| `f_fert` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{fert}" /> |Fertilization function for CO2 fixation| 1 | `reg_land, bio_land` ||
-| `D_npp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{npp}" />|Net primary productivity| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `f_igni` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{igni}" /> |Fire intensity function| 1 | `reg_land, bio_land` ||
-| `D_efire` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{fire}" /> |Fire emissions flux (land to atmosphere)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_eharv` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{harv}" /> |Harvest emissions flux (land to biosphere)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_egraz` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{graz}" /> |Grazing emissions flux (land to biosphere)|PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_fmort1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{mort1}" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> |`reg_land, bio_land` ||
-| `D_fmort2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{mort2}" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> |`reg_land, bio_land` ||
-| `f_resp` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{resp}" /> |Respiration function| 1 | `reg_land, bio_land` ||
-| `D_rh1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{rh}_1" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_fmet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{met}" /> |Litter carbon metabolized to soil organic carbon|  PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_rh2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{rh}_2" /> || PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
-| `D_nbp` | - ||  PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `f_fert` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{fert}" /> |fertilization function for CO2 fixation| 1 | `reg_land, bio_land` ||
+| `D_npp` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{npp}" />|net primary productivity (areal)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `f_igni` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{igni}" /> |wildfire intensity| 1 | `reg_land, bio_land` ||
+| `D_efire` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{fire}" /> |wildfire emissions (areal)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_eharv` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{harv}" /> |crop harvest emissions (areal)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_egraz` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,e_\mathrm{graz}" /> |pasture grazing emissions (areal)|PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_fmort1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{mort1}" /> |mortality flux to litter (areal)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> |`reg_land, bio_land` ||
+| `D_fmort2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{mort2}" /> |mortality flux to soil (areal)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> |`reg_land, bio_land` ||
+| `f_resp` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{resp}" /> |heterotrophic respiration factor| 1 | `reg_land, bio_land` ||
+| `D_rh1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{rh}_1" /> |litter respiration flux (areal)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_fmet` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,f_\mathrm{met}" /> |metabolisation flux (areal)|  PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_rh2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{rh}_2" /> |soil respiration flux (areal)| PgC Mha<sup>-1</sup> yr<sup>-1</sup> | `reg_land, bio_land` ||
+| `D_nbp` | - ||  PgC Mha<sup>-1</sup> yr<sup>-1</sup> |net biome productivity (areal)| `reg_land, bio_land` ||
 | `D_cveg` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{veg}" /> |Vegetation living biomass| PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
 | `D_csoil1` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{soil1}" /> || PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
 | `D_csoil2` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,c_\mathrm{soil2}" /> || PgC Mha<sup>-1</sup> | `reg_land, bio_land` | **yes** |
