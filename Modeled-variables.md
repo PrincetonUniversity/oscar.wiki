@@ -4,7 +4,7 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 
 | In code | In papers | Description | Units | Dimensions | Prog? |
 | --- | --- | --- | --- | --- |---|
-| `D_pCO2` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{pCO_2}" /> |Carbon dioxide flux| ppm | - ||
+| `D_pCO2` | <img src="https://latex.codecogs.com/gif.latex?\mathcal{F}_\mathrm{pCO_2}" /> |partial pressure of CO2 at sea surface| ppm | - ||
  `D_mld` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,h_\mathrm{mld}" /> || m | - ||
 | `D_dic` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{dic}" /> |Oceanic dissolved inorganic carbon| µmol kg<sup>-1</sup> | - ||
 | `D_Fin` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,F_\mathrm{in}" /> |Oceanic input flux | PgC yr<sup>-1</sup> | `box_osurf` ||
