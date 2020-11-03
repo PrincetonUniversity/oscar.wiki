@@ -16,7 +16,8 @@ Custom scenarios can be run using the `run_model` wrapper by changing the forcin
 ||||
 | `d_Acover` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,A" /> |Land cover change (human-induced transition from one biome to another)| Mha yr<sup>-1</sup> | `year, reg_land, bio_from, bio_to` |
 | `d_Hwood` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,H" /> |Wood harvest (extracting woody biomass without changing land cover)| PgC yr<sup>-1</sup> | `year, reg_land, bio_land` |
-| `d_Ashift` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,S" /> |Shifting cultivation (transition from one natural biome to another anthropogenic one)| Mha yr<sup>-1</sup> | `year, reg_land, bio_from, bio_to` |
+| `d_Ashift` | <img src="https://latex.codecogs.com/gif.latex?\delta\!\,S" /> |shifting cultivation: transition from one natural biome to another anthropogenic biome which occurs simultaneously with the reciprocal transition (i.e. same area is converted from anthropogenic to natural).
+| Mha yr<sup>-1</sup> | `year, reg_land, bio_from, bio_to` |
 ||||
 | `RF_contr` | <img src="https://latex.codecogs.com/gif.latex?\mathrm{RF}_\mathrm{con}" /> |Radiative forcing from contrails and human-induced cirrus clouds| W m<sup>-2</sup> | `year` |
 | `RF_volc` | <img src="https://latex.codecogs.com/gif.latex?\mathrm{RF}_\mathrm{volc}" /> |Natural radiative forcing from volcanic activity| W m<sup>-2</sup> | `year` |
