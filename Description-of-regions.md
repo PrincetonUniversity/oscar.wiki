@@ -2,16 +2,16 @@
 
   - [Optional Arrangements of Internal
     Regions](#optional-arrangements-of-internal-regions)
-      - [Houghton](#houghton)
+      - [Houghton_2001](#houghton)
       - [IMACLIM](#imaclim)
       - [Kyoto](#kyoto)
-      - [Raupach\*](#raupach)
-      - [RCP5](#rcp5)
-      - [RCP10\*](#rcp10)
-      - [RECCAP\*](#reccap)
-      - [SRES4](#sres4)
-      - [SRES11](#sres11)
-  - [GTAP Regions](#gtap-regions)
+      - [Raupach_2007](#raupach)
+      - [RCP_5reg](#rcp5)
+      - [RCP_10reg](#rcp10)
+      - [RECCAP1](#reccap)
+      - [SRES_4reg](#sres4)
+      - [SRES_11reg](#sres11)
+      - [GTAP7](#gtap-regions)
 
 While `OSCAR` produces strictly global diagnostics of its variables,
 internally it depends on the regional distribution of emissions. `OSCAR`
