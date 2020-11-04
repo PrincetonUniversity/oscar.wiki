@@ -178,7 +178,7 @@ Each of the model's variable is defined through a `Process` object; and a `Model
 ||||||
 | `D_OHC` | <img src="https://latex.codecogs.com/gif.latex?\Delta\!\,\mathrm{OHC}" /> |Ocean heat content| ZJ | - | **yes** |
 ||||||
-| `D_pH` | - |Ocean pH| 1 | - ||
+| `D_pH` | - |Ocean surface pH (acidification)| 1 | - ||
 
 
 ### Parameters
