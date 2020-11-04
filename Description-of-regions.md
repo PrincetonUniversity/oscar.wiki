@@ -24,7 +24,7 @@ constructor.
 A visual representation of the correspondence between the internal model
 regions and their geographic locations can be found in the maps below.
 
-## Houghton
+## Houghton_2001
 
 ![image](graphics/Houghton-globe.png)
 
@@ -36,31 +36,31 @@ regions and their geographic locations can be found in the maps below.
 
 ![image](graphics/Kyoto-globe.png)
 
-## Raupach\*
+## Raupach_2007
 
 ![image](graphics/Raupach*-globe.png)
 
-## RCP5
+## RCP_5reg
 
 ![image](graphics/RCP5-globe.png)
 
-## RCP10\*
+## RCP_10reg
 
 ![image](graphics/RCP10*-globe.png)
 
-## RECCAP\*
+## RECCAP1
 
 ![image](graphics/RECCAP*-globe.png)
 
-## SRES4
+## SRES_4reg
 
 ![image](graphics/SRES4-globe.png)
 
-## SRES11
+## SRES_11reg
 
 ![image](graphics/SRES11-globe.png)
 
-# GTAP Regions
+# GTAP7
 
 These larger regions are all constructed as aggregates of finer-scale
 regions defined in the Global Trade Analysis Project (GTAP) version
