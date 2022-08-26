@@ -2,7 +2,7 @@ These are the steps to run a Jupyter notebook given to you in the
 class on the cluster `myadroit`:
 
 
-1.  [Make sure you are connected through the VPN](#org4521382)
+1.  [Make sure you are on campus or connected through the VPN](#org4521382)
 2.  [Connect to myadroit](#org6a244b1)
 3.  [Upload a jupyter notebook and data to the server](#org2b61cd0)
 4.  [Request an interactive session on the server](#orge14382b)
@@ -13,7 +13,7 @@ class on the cluster `myadroit`:
 
 <a id="org4521382"></a>
 
-# Make sure you are connected through the VPN
+# Make sure you are on campus or connected through the VPN
 
 The adroit cluster is only accessible while on-campus network or through a VPN. You will need  [GlobalProtect](https://princeton.service-now.com/service?id=kb_article&sys_id=1eb71d161b678c50435885d56b4bcb91) to be connected.
 
